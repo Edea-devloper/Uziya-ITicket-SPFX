@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "useGulp": false,
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.22.2",
+    "sdksVersions": {},
+    "version": "1.22.2",
+    "libraryName": "i-ticket",
+    "libraryId": "336807db-9c5c-47ec-b1a9-69d297aba7be",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "iTicket",
+    "solutionShortDescription": "iTicket description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

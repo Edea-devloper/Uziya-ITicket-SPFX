@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "i-ticket-client-side-solution",
+    "id": "47fad4cc-6049-40e4-8be6-d358b8910ff0",
+    "version": "1.0.1.8",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.22.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "iTicket description"
+      },
+      "longDescription": {
+        "default": "iTicket description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "i-ticket Feature",
+        "description": "The feature that activates elements of the i-ticket solution.",
+        "id": "8ac94c79-f5a5-49be-a4f4-eef1bcc030a8",
+        "version": "1.0.1.8"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/i-ticket.sppkg"
+  }
+}
